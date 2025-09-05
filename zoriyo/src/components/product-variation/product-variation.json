@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_product_variation_product_variations",
+  "info": {
+    "displayName": "Product Variation"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "attributes": {
+      "type": "json"
+    },
+    "price": {
+      "type": "decimal"
+    },
+    "stockQuantity": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

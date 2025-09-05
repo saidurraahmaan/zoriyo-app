@@ -1,0 +1,29 @@
+{
+    "collectionName": "components_shipping_component_shipping_components",
+    "info": {
+        "displayName": "Shipping Component"
+    },
+    "options": {},
+    "attributes": {
+        "shippingUnit": {
+            "type": "enumeration",
+            "enum": [
+                "PerOrder",
+                "PerItem",
+                "PerBatch",
+                "PerKg"
+            ]
+        },
+        "shippingRules": {
+            "type": "component",
+            "component": "shipping-rule.shipping-rule",
+            "repeatable": true
+        },
+        "freeShipping": {
+            "type": "component",
+            "component": "free-shipping-rule.free-shipping-rule",
+            "repeatable": true
+        }
+    },
+    "config": {}
+}

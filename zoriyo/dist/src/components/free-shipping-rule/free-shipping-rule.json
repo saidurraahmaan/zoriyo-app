@@ -1,0 +1,35 @@
+{
+    "collectionName": "components_free_shipping_rule_free_shipping_rules",
+    "info": {
+        "displayName": "Free Shipping Rule"
+    },
+    "options": {},
+    "attributes": {
+        "conditionType": {
+            "type": "enumeration",
+            "enum": [
+                "Quantity",
+                "OrderTotal",
+                "Category",
+                "ShippingType",
+                "Location"
+            ]
+        },
+        "value": {
+            "type": "string"
+        },
+        "applicableShippingType": {
+            "type": "enumeration",
+            "enum": [
+                "Standard",
+                "Frozen",
+                "Bulk",
+                "Weighted"
+            ]
+        },
+        "active": {
+            "type": "boolean"
+        }
+    },
+    "config": {}
+}

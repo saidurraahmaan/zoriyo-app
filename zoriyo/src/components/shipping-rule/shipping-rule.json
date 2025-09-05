@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_shipping_rule_shipping_rules",
+  "info": {
+    "displayName": "Shipping Rule"
+  },
+  "options": {},
+  "attributes": {
+    "conditionType": {
+      "type": "enumeration",
+      "enum": [
+        "Quantity",
+        "Weight",
+        "Location",
+        "ShippingType"
+      ]
+    },
+    "minValue": {
+      "type": "decimal"
+    },
+    "maxValue": {
+      "type": "decimal"
+    },
+    "location": {
+      "type": "string"
+    },
+    "shippingType": {
+      "type": "enumeration",
+      "enum": [
+        "Standard",
+        "Frozen",
+        "Bulk",
+        "Weighted"
+      ]
+    },
+    "charge": {
+      "type": "decimal"
+    },
+    "active": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}
